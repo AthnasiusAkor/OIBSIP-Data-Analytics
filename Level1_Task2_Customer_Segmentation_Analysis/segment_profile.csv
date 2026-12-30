@@ -1,0 +1,5 @@
+Segment,Customers,Recency_median,Frequency_median,Monetary_median,TotalRevenue,CustomerShare_%,RevenueShare_%
+Champions,539,80.0,5.0,38048600.0,23746783600,19.3,47.1
+Recent / Promising,433,30.0,2.0,9410700.0,5882087800,15.5,11.7
+At-Risk High-Value,1002,252.0,2.0,14302000.0,18922742100,35.9,37.5
+Dormant Low-Value,820,353.0,1.0,1825450.0,1897026700,29.3,3.8
